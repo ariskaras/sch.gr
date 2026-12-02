@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ναρκαλιευτής | Τετράδια Φυσικής</title>
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Roboto+Slab:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="minesweeper.css">
+</head>
+
+<body>
+  <header>
+    <a href="../index.html" class="logo-link">
+      <div class="header-container">
+        <img src="../images/earth.jpg" alt="Logo" class="oval-image">
+        <div>
+          <div class="title-text">Τετράδια Φυσικής</div>
+          <div class="subheader">«...γιατί Τέχνη δεν είναι μόνο η Φυσική»</div>
+        </div>
+      </div>
+    </a>
+
+    <div class="gif-container">
+      <img src="../images/bird.gif" alt="">
+    </div>
+
+    <nav>
+      <a href="../index.html">Αρχική</a>
+      <!--<a href="gallery.html" aria-label="Γκαλερί"><i class="fas fa-camera"></i></a>-->
+      <a href="games.html" class="active" aria-label="Παιχνίδια" title="Παιχνίδια"><i class="fas fa-gamepad"></i></a>
+      <a href="../other/contact.html" class="contact-link" aria-label="Επικοινωνία"><i class="fas fa-envelope"></i></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="ms-box" aria-label="Ναρκαλιευτής">
+      <h1 class="ms-title">Ναρκαλιευτής</h1>
+
+      <div class="ms-levels" role="group" aria-label="Επίπεδο δυσκολίας">
+        <button type="button" class="ms-level active" data-level="easy">Αρχάριος</button>
+        <button type="button" class="ms-level" data-level="medium">Μεσαίος</button>
+        <button type="button" class="ms-level" data-level="hard">Ειδικός</button>
+      </div>
+
+      <div class="ms-bar">
+        <div class="ms-stat" title="Νάρκες που απομένουν">
+          <i class="fas fa-bomb"></i> <span id="ms-mines">000</span>
+        </div>
+        <div class="ms-actions">
+          <button type="button" id="ms-restart" class="ms-btn" aria-label="Νέο παιχνίδι" title="Νέο παιχνίδι">
+            <i class="fas fa-rotate-right"></i> Νέο
+          </button>
+          <button type="button" id="ms-flagmode" class="ms-btn" aria-pressed="false" title="Εναλλαγή σημαίας (για οθόνες αφής)">
+            <i class="fas fa-flag"></i> Σημαία
+          </button>
+        </div>
+        <div class="ms-stat" title="Χρόνος">
+          <i class="fas fa-clock"></i> <span id="ms-time">000</span>
+        </div>
+      </div>
+
+      <div class="ms-board-wrap" id="ms-wrap">
+        <div class="ms-board" id="ms-board"></div>
+      </div>
+
+      <p class="ms-message" id="ms-message" aria-live="polite"></p>
+      <p class="ms-best" id="ms-best"></p>
+
+      <p class="ms-help">
+        <strong>Κλικ:</strong> ανοίγει το κουτάκι &nbsp;·&nbsp;
+        <strong>Δεξί κλικ</strong> ή <strong>παρατεταμένο πάτημα:</strong> σημαία &nbsp;·&nbsp;
+        <strong>Κλικ σε αριθμό</strong> με αρκετές σημαίες γύρω του: ανοίγει τα υπόλοιπα γειτονικά.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Τετράδια Φυσικής</p>
+  </footer>
+
+  <script src="minesweeper.js"></script>
+</body>
+</html>

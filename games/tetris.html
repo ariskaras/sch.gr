@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Τουβλάκια | Τετράδια Φυσικής</title>
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Roboto+Slab:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="tetris.css">
+</head>
+
+<body>
+  <header>
+    <a href="../index.html" class="logo-link">
+      <div class="header-container">
+        <img src="../images/earth.jpg" alt="Logo" class="oval-image">
+        <div>
+          <div class="title-text">Τετράδια Φυσικής</div>
+          <div class="subheader">«...γιατί Τέχνη δεν είναι μόνο η Φυσική»</div>
+        </div>
+      </div>
+    </a>
+
+    <div class="gif-container">
+      <img src="../images/bird.gif" alt="">
+    </div>
+
+    <nav>
+      <a href="../index.html">Αρχική</a>
+      <a href="games.html" class="active" aria-label="Παιχνίδια" title="Παιχνίδια"><i class="fas fa-gamepad"></i></a>
+      <a href="../other/contact.html" class="contact-link" aria-label="Επικοινωνία"><i class="fas fa-envelope"></i></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="tt-box" aria-label="Τουβλάκια">
+      <h1 class="tt-title">Τουβλάκια</h1>
+
+      <div class="tt-layout">
+        <div class="tt-board-wrap">
+          <canvas id="tt-board" width="450" height="660" aria-label="Ταμπλό παιχνιδιού"></canvas>
+          <div class="tt-overlay" id="tt-overlay">
+            <p id="tt-msg">Πάτα Έναρξη</p>
+            <button type="button" id="tt-start" class="tt-btn tt-btn-main"><i class="fas fa-play"></i> Έναρξη</button>
+          </div>
+        </div>
+
+        <div class="tt-side">
+          <div class="tt-stat">Επόμενο
+            <canvas id="tt-next" width="120" height="120" aria-label="Επόμενο κομμάτι"></canvas>
+          </div>
+          <div class="tt-stat">Βαθμοί <span id="tt-score">0</span></div>
+          <div class="tt-stat">Γραμμές <span id="tt-lines">0</span></div>
+          <div class="tt-stat">Επίπεδο <span id="tt-level">1</span></div>
+          <div class="tt-stat">Ρεκόρ <span id="tt-best">0</span></div>
+          <button type="button" id="tt-pause" class="tt-btn"><i class="fas fa-pause"></i> Παύση</button>
+        </div>
+      </div>
+
+      <div class="tt-touch" id="tt-touch">
+        <button type="button" class="tt-key" data-act="left" aria-label="Αριστερά"><i class="fas fa-arrow-left"></i></button>
+        <button type="button" class="tt-key" data-act="rotate" aria-label="Περιστροφή"><i class="fas fa-rotate-right"></i></button>
+        <button type="button" class="tt-key" data-act="right" aria-label="Δεξιά"><i class="fas fa-arrow-right"></i></button>
+        <button type="button" class="tt-key" data-act="down" aria-label="Κάτω"><i class="fas fa-arrow-down"></i></button>
+        <button type="button" class="tt-key" data-act="drop" aria-label="Πτώση"><i class="fas fa-angles-down"></i></button>
+      </div>
+
+      <p class="tt-help">
+        Βελάκια ← → για κίνηση, ↑ για περιστροφή, ↓ για πιο γρήγορη πτώση, διάστημα για άμεση πτώση, P για παύση.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Τετράδια Φυσικής</p>
+  </footer>
+
+  <script src="tetris.js"></script>
+</body>
+</html>

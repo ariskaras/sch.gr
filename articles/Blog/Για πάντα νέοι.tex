@@ -1,0 +1,59 @@
+\documentclass[a4paper,10pt]{book}
+\usepackage{fontspec,xunicode,xltxtra,xgreek,xcolor}
+\setmainfont[Mapping=tex-text]{Times New Roman}
+\usepackage{amssymb,unicode-math,tikz}
+\usepackage[hmargin=0.8in,vmargin=0.8in]{geometry}
+\usepackage{pgfplots,subfig}
+\pgfplotsset{compat=newest}
+\usepackage{enumerate,paralist,tcolorbox,graphicx,wrapfig}
+\usepackage{textcomp}
+
+
+
+\begin{document}
+ \pagestyle{empty}
+ %\pagecolor{black}
+ %\color{white}
+ 
+ \noindent {\huge {\textbf{Για πάντα νέοι}}}\\[10pt]
+      
+      \begin{wrapfigure}{l}{0.5\textwidth}
+         \centering
+         \includegraphics[width=0.5\textwidth]{1.jpg}
+      \end{wrapfigure}
+  
+  Θα εξετάσουμε θεωρητικά τον χρόνο εκπομπής - ανίχνευσης ενός φωτεινού παλμού για δύο αδρανειακά συστήματα αναφοράς.
+  
+  Στο σχήμα φαίνεται ένα βαγόνι τρένου ύψους $d$ που είναι αρχικά ακίνητο (σύστημα αναφοράς $Ο$). Ο παρατηρητής $Π_1$ βρίσκεται μέσα στο βαγόνι ενώ ο παρατηρητής $Π_2$ βρίσκεται στο έδαφος (σύστημα αναφοράς Ο\textasciiacute). Φωτεινός παλμός εκπέμπεται κατακόρυφα προς τα πάνω από μια πηγή φωτός που βρίσκεται στο πάτωμα του βαγονιού και ανακλάται σε καθρέφτη που έχει προσαρμοστεί στην οροφή του βαγονιού.
+  Τί χρόνο θα μετρήσουν οι δύο παρατηρητές ως προς τα $Ο$ και Ο\textasciiacute;  
+  \par To φως τρέχει με σταθερή ταχύτητα $c=300.000\,\displaystyle \frac{km}{s}$ και η απόσταση που θα διανύσει μέχρι να ξαναεπιστρέψει είναι $2d$. Οι δύο παρατηρητές είναι ακίνητοι ως προς το Ο και Ο\textasciiacute και άρα ο χρόνος εκπομπής- λήψης θα είναι:$$\boxed{Δt_o=\displaystyle \frac{2d}{c}}\;\;\;\;\;(1)$$ 
+  \par Επαναλαμβάνoυμε το ίδιο πείραμα με κινούμενο τώρα τρένο με σταθερή ταχύτητα $v$. Για τον παρατηρητή $Π_1$ δεν αλλάζει κάτι αφού είναι ακίνητος ως προς το σύστημα αναφοράς $Ο$. Το φως θα διανύσει την ίδια συνολική απόσταση $2d$ και θα μετρήσει πάλι χρόνο $Δt_o$. Για τον παρατηρητή όμως $Π_2$ ως προς το Ο\textasciiacute , το φως θα διανύσει συνολική απόσταση $2\ell$, αφού στο ενδιάμεσο διάστημα το τρένο θα έχει μετατοπισθεί κατά $v\cdot Δt$. Ας εξετάσουμε λοιπόν τoν χρόνο $Δt$ που μετράει ο $Π_2$ ως προς το σύστημα αναφοράς του Ο\textasciiacute:     
+         \begin{figure}[ht!]
+             \centering
+             \includegraphics[width=16cm]{2.jpg}
+         \end{figure}
+    
+    Το ύψος $d$ του βαγονιού είναι μεσοκάθετος του ισοσκελούς τριγώνου με πλευρές μήκους $\ell$ και βάση $v\cdot Δt$. Από πυθαγόρειο θεώρημα $\ell=\sqrt{d^{2}+\left( \displaystyle \frac{vΔt}{2} \right)^2}$, οπότε ο χρόνος $Δt$ θα είναι:
+   $$Δt=\displaystyle \frac{2\ell}{c}=\displaystyle \frac{2\sqrt{d^{2}+\left( \displaystyle \frac{vΔt}{2} \right)^2}}{c} \stackrel{(\,)^2}{\Longrightarrow} Δt^2=\displaystyle \frac{4}{c^2}d^2+\displaystyle \frac{4}{c^2}\displaystyle \frac{v^{2}Δt^2}{4}\Longrightarrow Δt^2-\displaystyle \frac{v^2}{c^2}Δt^2= \displaystyle \frac{4}{c^2}d^2 \stackrel{(1)}{\Longrightarrow}$$ 
+   $$Δt^{2}\left(1-\displaystyle \frac{v^2}{c^2}\right)=\displaystyle \frac{4}{c^2}\displaystyle \frac{c^{2}Δt_{o}^{2}}{4}\Longrightarrow Δt^2=\displaystyle \frac{Δt_{o}^{2}}{\left(1-\displaystyle \frac{v^2}{c^2}\right)}\Longrightarrow \boxed{Δt=\displaystyle \frac{Δt_o}{\sqrt{1-\left(\displaystyle \frac{v}{c}\right)^{2}}}}\;\;\;\;\;(2)$$
+   \begin{itemize}
+      \item Συγκρίνοντας τους χρόνους $Δt_o$ και $Δt$ που μετρούν αντίστοιχα οι παρατηρητές $Π_1$ και $Π_2$ βλέπουμε ότι είναι διαφορετικοί. Δηλαδή το ίδιο φαινόμενο διήρκησε περισσότερο για τον παρατηρητή $Π_2$ που μετράει στο σύστημα του Ο\textasciiacute : $$Δt>Δt_o$$  Αυτό ονομάζεται \textbf{\textit{διαστολή του χρόνου}}.  
+      \item Ο χρόνος $Δt_o$ ονομάζεται \textit{ιδιοχρόνος} και είναι ο χρόνος που μετρά κάθε ακίνητος παρατηρητής ως προς ένα αδρανειακό σύστημα αναφοράς, ο $Π_1$ ως προς το Ο.  
+      \item Παρατηρήστε στην σχέση (2), όταν η ταχύτητα του τρένου είναι μηδέν ($v=0$), τότε $Δt=Δt_ο$.
+    \end{itemize}
+   \begin{center}
+          \tcbset {width=15cm,box align=top,nobeforeafter}
+                 \begin{tcolorbox}
+                    \textcolor{black}{\hspace{5pt} Ο χρόνος δεν είναι απόλυτος αλλά σχετικός και εξαρτάται από την ταχύτητα ενός συστήματος αναφοράς ως προς ένα άλλο. Τα κινούμενα ρολόγια αργούν περισσότερο καθώς το δευτερόλεπτο διαρκεί περισσότερο.
+                  }
+                 \end{tcolorbox}
+            \end{center}
+  \par Σκεφτείται τώρα όλες τις βιολογικές διεργασίες που συμβαίνουν στον άνθρωπο κατά την διάρκεια της ζωής του. Ο χρόνος περνά πιο γρήγορα για έναν άνθρωπο που είναι ακίνητος σε σχέση με έναν άλλο άνθρωπο που κινείται. Κινηθείτε λοιπόν αδιάκοπα -σωματικά, ψυχικά, πνευματικά- κατά το κέφι σας και μείνετε... για πάντα νέοι. \\
+  
+  \underline{Αναφορές}:\\
+  
+  \textit{Huge D. Young, Πανεπιστημιακή Φυσική, εκδόσεις Παπαζήση}.
+      
+      
+      
+\end{document}

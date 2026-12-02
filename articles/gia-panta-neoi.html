@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Για πάντα νέοι - Τετράδια Φυσικής</title>
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Roboto+Slab:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+
+  <!-- MathJax: αναγνώριση των $...$ και $$...$$ -->
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']]
+      }
+    };
+  </script>
+  <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+
+<body>
+  <header>
+    <a href="../index.html" class="logo-link">
+      <div class="header-container">
+        <img src="../images/earth.jpg" alt="Logo" class="oval-image">
+        <div>
+          <div class="title-text">Τετράδια Φυσικής</div>
+          <div class="subheader">«...γιατί Τέχνη δεν είναι μόνο η Φυσική»</div>
+        </div>
+      </div>
+    </a>
+
+    <div class="gif-container">
+      <img src="../images/bird.gif" alt="">
+    </div>
+
+    <nav>
+      <a href="../index.html">Αρχική</a>
+      <!--<a href="gallery.html" aria-label="Γκαλερί"><i class="fas fa-camera"></i></a>-->
+      <a href="../games/games.html" aria-label="Παιχνίδια" title="Παιχνίδια"><i class="fas fa-gamepad"></i></a>
+      <a href="../other/contact.html" class="contact-link" aria-label="Επικοινωνία"><i class="fas fa-envelope"></i></a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="layout">
+
+      <!-- Αριστερό sidebar -->
+      <aside class="sidebar sidebar-left">
+        <section class="widget">
+          <h2>Κατηγορίες</h2>
+
+          <div class="cat dropdown">
+            <div class="cat-title">Φυσική και σχολείο</div>
+            <div class="school-columns">
+              <ul class="cat-list">
+                <li><a href="a-gymnasiou.html">Α Γυμνασίου</a></li>
+                <li><a href="b-gymnasiou.html">Β Γυμνασίου</a></li>
+                <li><a href="g-gymnasiou.html">Γ Γυμνασίου</a></li>
+              </ul>
+              <ul class="cat-list">
+                <li><a href="a-lykeiou.html">Α Λυκείου</a></li>
+                <li><a href="b-lykeiou.html">Β Λυκείου</a></li>
+                <li><a href="g-lykeiou.html">Γ Λυκείου</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="cat dropdown">
+            <div class="cat-title">Πειράματα Φυσικής</div>
+            <ul class="cat-list">
+              <li><a href="a-gymnasiou.html">Εργαστήριο</a></li>
+              <li><a href="b-gymnasiou.html">Μηχανική</a></li>
+              <li><a href="b-gymnasiou.html">Ηλεκτρισμός</a></li>
+              <li><a href="b-gymnasiou.html">Οπτική</a></li>
+            </ul>
+          </div>
+
+          <div class="cat dropdown">
+            <div class="cat-title">Αστρονομία</div>
+            <ul class="cat-list">
+              <li><a href="a-gymnasiou.html">Νυχτερινός ουρανός</a></li>
+              <li><a href="b-gymnasiou.html">Τηλεσκόπιο</a></li>
+              <li><a href="b-gymnasiou.html">Εκπληκτικά στοιχεία</a></li>
+            </ul>
+          </div>
+
+          <div class="cat dropdown">
+            <div class="cat-title">Ερωτήσεις-Απαντήσεις</div>
+            <ul class="cat-list">
+              <li><a href="a-gymnasiou.html">Πλανήτης Γη</a></li>
+              <li><a href="b-gymnasiou.html">Διάστημα</a></li>
+              <li><a href="b-gymnasiou.html">Κοινωνία</a></li>
+            </ul>
+          </div>
+        </section>
+      </aside>
+
+      <!-- Κέντρο: πλήρες άρθρο -->
+      <div class="content">
+        <article class="full-article">
+
+          <h1>Για πάντα νέοι</h1>
+          <p class="post-meta"><i class="fa-regular fa-comment"></i> (0)</p>
+
+          <img class="article-img-center img-1" src="../images/1.jpg" alt="Σχήμα βαγονιού τρένου">
+
+          <p>Θα εξετάσουμε θεωρητικά τον χρόνο εκπομπής - ανίχνευσης ενός φωτεινού παλμού για δύο αδρανειακά συστήματα αναφοράς.</p>
+
+          <p>Στο σχήμα φαίνεται ένα βαγόνι τρένου ύψους $d$ που είναι αρχικά ακίνητο (σύστημα αναφοράς $O$). Ο παρατηρητής $\Pi_1$ βρίσκεται μέσα στο βαγόνι ενώ ο παρατηρητής $\Pi_2$ βρίσκεται στο έδαφος (σύστημα αναφοράς $O'$). Φωτεινός παλμός εκπέμπεται κατακόρυφα προς τα πάνω από μια πηγή φωτός που βρίσκεται στο πάτωμα του βαγονιού και ανακλάται σε καθρέφτη που έχει προσαρμοστεί στην οροφή του βαγονιού.</p>
+
+          <p>Τί χρόνο θα μετρήσουν οι δύο παρατηρητές ως προς τα $O$ και $O'$;</p>
+
+          <p>Το φως τρέχει με σταθερή ταχύτητα $c = 300.000\,\mathrm{km/s}$ και η απόσταση που θα διανύσει μέχρι να ξαναεπιστρέψει είναι $2d$. Οι δύο παρατηρητές είναι ακίνητοι ως προς το $O$ και $O'$ και άρα ο χρόνος εκπομπής - λήψης θα είναι:</p>
+
+          <p class="eq">$$\Delta t_o = \frac{2d}{c} \qquad (1)$$</p>
+
+          <p>Επαναλαμβάνουμε το ίδιο πείραμα με κινούμενο τώρα τρένο με σταθερή ταχύτητα $v$. Για τον παρατηρητή $\Pi_1$ δεν αλλάζει κάτι αφού είναι ακίνητος ως προς το σύστημα αναφοράς $O$. Το φως θα διανύσει την ίδια συνολική απόσταση $2d$ και θα μετρήσει πάλι χρόνο $\Delta t_o$. Για τον παρατηρητή όμως $\Pi_2$ ως προς το $O'$, το φως θα διανύσει συνολική απόσταση $2\ell$, αφού στο ενδιάμεσο διάστημα το τρένο θα έχει μετατοπισθεί κατά $v \cdot \Delta t$. Ας εξετάσουμε λοιπόν τον χρόνο $\Delta t$ που μετράει ο $\Pi_2$ ως προς το σύστημα αναφοράς του $O'$:</p>
+
+          <img class="article-img-center img-2" src="../images/2.jpg" alt="Διάγραμμα κίνησης φωτεινού παλμού σε κινούμενο τρένο">
+
+          <p>Το ύψος $d$ του βαγονιού είναι μεσοκάθετος του ισοσκελούς τριγώνου με πλευρές μήκους $\ell$ και βάση $v \cdot \Delta t$. Από πυθαγόρειο θεώρημα </p>
+
+           <p class="eq">$$\ell = \sqrt{d^2 + \left( \frac{v\Delta t}{2} \right)^2}$$</p>
+     
+           <p> Οπότε ο χρόνος $\Delta t$ θα είναι:</p>
+
+          <p class="eq">$$\Delta t = \frac{2\ell}{c} = \frac{2\sqrt{d^2 + \left( \frac{v\Delta t}{2} \right)^2}}{c} \stackrel{(\,)^2}{\Longrightarrow} \Delta t^2 = \frac{4}{c^2}d^2 + \frac{4}{c^2}\frac{v^2\Delta t^2}{4} \Longrightarrow \Delta t^2 - \frac{v^2}{c^2}\Delta t^2 = \frac{4}{c^2}d^2 $$</p>
+
+          <p class="eq">$$\stackrel{(1)}{\Longrightarrow}\Delta t^2 \left(1 - \frac{v^2}{c^2}\right) = \frac{4}{c^2}\frac{c^2\Delta t_o^2}{4} \Longrightarrow \Delta t^2 = \frac{\Delta t_o^2}{1 - \frac{v^2}{c^2}} \Longrightarrow \Delta t = \frac{\Delta t_o}{\sqrt{1 - \left(\frac{v}{c}\right)^2}} \qquad (2)$$</p>
+
+          <ul class="article-list">
+            <li>Συγκρίνοντας τους χρόνους $\Delta t_o$ και $\Delta t$ που μετρούν αντίστοιχα οι παρατηρητές $\Pi_1$ και $\Pi_2$ βλέπουμε ότι είναι διαφορετικοί. Δηλαδή το ίδιο φαινόμενο διήρκησε περισσότερο για τον παρατηρητή $\Pi_2$ που μετράει στο σύστημα του $O'$: $$\Delta t > \Delta t_o$$ Αυτό ονομάζεται <strong>διαστολή του χρόνου</strong>.</li>
+            <li>Ο χρόνος $\Delta t_o$ ονομάζεται <em>ιδιοχρόνος</em> και είναι ο χρόνος που μετρά κάθε ακίνητος παρατηρητής ως προς ένα αδρανειακό σύστημα αναφοράς, ο $\Pi_1$ ως προς το $O$.</li>
+            <li>Παρατηρήστε στην σχέση (2). Όταν η ταχύτητα του τρένου είναι μηδέν ($v = 0$), τότε $\Delta t = \Delta t_o$.</li>
+          </ul>
+
+          <div class="quote-box">
+            <div class="quote-box-inner">
+              Ο χρόνος δεν είναι απόλυτος αλλά σχετικός και εξαρτάται από την ταχύτητα ενός συστήματος αναφοράς ως προς ένα άλλο. Τα κινούμενα ρολόγια αργούν περισσότερο καθώς το δευτερόλεπτο διαρκεί περισσότερο.
+            </div>
+          </div>
+
+          <p>Σκεφτείτε τώρα όλες τις βιολογικές διεργασίες που συμβαίνουν στον άνθρωπο κατά τη διάρκεια της ζωής του. Ο χρόνος περνά πιο γρήγορα για έναν άνθρωπο που είναι ακίνητος σε σχέση με έναν άλλο άνθρωπο που κινείται. Κινηθείτε λοιπόν αδιάκοπα -σωματικά, ψυχικά, πνευματικά- κατά το κέφι σας και μείνετε... για πάντα νέοι.</p>
+
+          <div class="references">
+            <strong>Αναφορές:</strong>
+            <ul>
+              <li><em>Hugh D. Young, Πανεπιστημιακή Φυσική, εκδόσεις Παπαζήση</em>.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+
+      <!-- Δεξιό sidebar -->
+      <aside class="sidebar sidebar-right">
+        <section class="widget" aria-label="Ημερολόγιο">
+          <div class="cal-header">
+            <button type="button" id="cal-prev" aria-label="Προηγούμενος μήνας"><i class="fas fa-chevron-left"></i></button>
+            <span class="cal-title" id="cal-title"></span>
+            <button type="button" id="cal-next" aria-label="Επόμενος μήνας"><i class="fas fa-chevron-right"></i></button>
+          </div>
+          <div class="cal-weekdays">
+            <span>Δε</span><span>Τρ</span><span>Τε</span><span>Πε</span><span>Πα</span><span>Σα</span><span>Κυ</span>
+          </div>
+          <div class="cal-days" id="cal-days"></div>
+          <button type="button" class="cal-today-btn" id="cal-today">Σήμερα <span id="cal-time"></span></button>
+        </section>
+
+        <section class="widget">
+          <h2>Χρήσιμοι σύνδεσμοι</h2>
+          <ul class="links-list">
+            <li>
+              <a href="https://phet.colorado.edu/el/" target="_blank" rel="noopener">PhET Colorado <i class="fas fa-up-right-from-square"></i></a>
+              <small>Διαδραστικές προσομοιώσεις φυσικής</small>
+            </li>
+            <li>
+              <a href="https://trapeza.iep.edu.gr/" target="_blank" rel="noopener">Τράπεζα Θεμάτων <i class="fas fa-up-right-from-square"></i></a>
+              <small>Θέματα διαβαθμισμένης δυσκολίας</small>
+            </li>
+            <li>
+              <a href="https://lms.digitalschool.gov.gr/login/index.php" target="_blank" rel="noopener">Ψηφιακό φροντιστήριο <i class="fas fa-up-right-from-square"></i></a>
+              <small>Ψηφιακή πλατφόρμα του ΥΠΑΙΘΑ για δωρεάν εκπαιδευτική υποστήριξη</small>
+            </li>
+            <li>
+              <a href="https://www.study4exams.gr/" target="_blank" rel="noopener">Study4exams <i class="fas fa-up-right-from-square"></i></a>
+              <small>Ψηφιακά εκπαιδευτικά βοηθήματα</small>
+            </li>
+          </ul>
+        </section>
+      </aside>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Τετράδια Φυσικής</p>
+  </footer>
+
+  <script src="../script.js"></script>
+</body>
+</html>

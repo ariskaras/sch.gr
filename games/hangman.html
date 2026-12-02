@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Κρεμάλα | Τετράδια Φυσικής</title>
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Roboto+Slab:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="hangman.css">
+</head>
+
+<body>
+  <header>
+    <a href="../index.html" class="logo-link">
+      <div class="header-container">
+        <img src="../images/earth.jpg" alt="Logo" class="oval-image">
+        <div>
+          <div class="title-text">Τετράδια Φυσικής</div>
+          <div class="subheader">«...γιατί Τέχνη δεν είναι μόνο η Φυσική»</div>
+        </div>
+      </div>
+    </a>
+
+    <div class="gif-container">
+      <img src="../images/bird.gif" alt="">
+    </div>
+
+    <nav>
+      <a href="../index.html">Αρχική</a>
+      <!--<a href="gallery.html" aria-label="Γκαλερί"><i class="fas fa-camera"></i></a>-->
+      <a href="games.html" class="active" aria-label="Παιχνίδια" title="Παιχνίδια"><i class="fas fa-gamepad"></i></a>
+      <a href="../other/contact.html" class="contact-link" aria-label="Επικοινωνία"><i class="fas fa-envelope"></i></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hm-box" aria-label="Κρεμάλα">
+      <h1 class="hm-title">Κρεμάλα</h1>
+
+      <!-- Βήμα 1: ο ένας παίκτης γράφει κρυφά τη λέξη -->
+      <form class="hm-setup" id="hm-setup" autocomplete="off">
+        <p class="hm-intro">
+          Ένας παίκτης γράφει τη λέξη ή τη φράση, ενώ οι υπόλοιποι δεν κοιτάζουν την οθόνη.
+          Μετά οι άλλοι επιλέγουν γράμματα για να τη βρουν.
+        </p>
+
+        <label for="hm-secret">Μυστική λέξη ή φράση</label>
+        <div class="hm-secret-row">
+          <input type="password" id="hm-secret" maxlength="25" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Γράψε στα ελληνικά">
+          <button type="button" id="hm-peek" class="hm-icon-btn" aria-label="Εμφάνιση της λέξης" title="Εμφάνιση / απόκρυψη"><i class="fas fa-eye"></i></button>
+        </div>
+
+        <p class="hm-error" id="hm-error" role="alert"></p>
+        <button type="submit" class="hm-btn hm-btn-main"><i class="fas fa-play"></i> Ξεκίνα</button>
+      </form>
+
+      <!-- Βήμα 2: το παιχνίδι -->
+      <div class="hm-game" id="hm-game" hidden>
+        <div class="hm-info">
+          <div class="hm-stat">Λάθη <span id="hm-wrong">0</span> / 6</div>
+          <div class="hm-stat">Νίκες <span id="hm-wins">0</span></div>
+          <div class="hm-stat">Ήττες <span id="hm-losses">0</span></div>
+        </div>
+
+        <svg class="hm-figure" id="hm-figure" viewBox="0 0 200 240" role="img" aria-label="Η κρεμάλα">
+          <g class="gallows">
+            <line x1="20" y1="226" x2="120" y2="226"/>
+            <line x1="50" y1="226" x2="50" y2="20"/>
+            <line x1="50" y1="20" x2="140" y2="20"/>
+            <line x1="50" y1="52" x2="82" y2="20"/>
+            <line x1="140" y1="20" x2="140" y2="55"/>
+          </g>
+          <g class="body">
+            <circle class="part" cx="140" cy="72" r="17"/>
+            <line class="part" x1="140" y1="89" x2="140" y2="150"/>
+            <line class="part" x1="140" y1="105" x2="115" y2="132"/>
+            <line class="part" x1="140" y1="105" x2="165" y2="132"/>
+            <line class="part" x1="140" y1="150" x2="118" y2="192"/>
+            <line class="part" x1="140" y1="150" x2="162" y2="192"/>
+          </g>
+        </svg>
+
+        <div class="hm-word" id="hm-word" aria-live="polite"></div>
+
+        <p class="hm-message" id="hm-message" aria-live="polite"></p>
+
+        <div class="hm-keyboard" id="hm-keyboard" role="group" aria-label="Γράμματα"></div>
+
+        <button type="button" id="hm-new" class="hm-btn"><i class="fas fa-rotate-right"></i> Νέα λέξη</button>
+
+        <p class="hm-help">
+          Μπορείς να πατάς και τα πλήκτρα του πληκτρολογίου. Με ελληνικό πληκτρολόγιο γράφεις απευθείας,
+          ενώ με λατινικό ισχύει η αντιστοίχιση (A→Α, B→Β, G→Γ, D→Δ κ.ο.κ.).
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Τετράδια Φυσικής</p>
+  </footer>
+
+  <script src="hangman.js"></script>
+</body>
+</html>

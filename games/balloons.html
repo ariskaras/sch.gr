@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Μπαλόνια | Τετράδια Φυσικής</title>
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Roboto+Slab:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="balloons.css">
+</head>
+
+<body>
+  <header>
+    <a href="../index.html" class="logo-link">
+      <div class="header-container">
+        <img src="../images/earth.jpg" alt="Logo" class="oval-image">
+        <div>
+          <div class="title-text">Τετράδια Φυσικής</div>
+          <div class="subheader">«...γιατί Τέχνη δεν είναι μόνο η Φυσική»</div>
+        </div>
+      </div>
+    </a>
+
+    <div class="gif-container">
+      <img src="../images/bird.gif" alt="">
+    </div>
+
+    <nav>
+      <a href="../index.html">Αρχική</a>
+      <!--<a href="gallery.html" aria-label="Γκαλερί"><i class="fas fa-camera"></i></a>-->
+      <a href="games.html" class="active" aria-label="Παιχνίδια" title="Παιχνίδια"><i class="fas fa-gamepad"></i></a>
+      <a href="../other/contact.html" class="contact-link" aria-label="Επικοινωνία"><i class="fas fa-envelope"></i></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="bl-box" aria-label="Μπαλόνια">
+      <h1 class="bl-title">Μπαλόνια</h1>
+
+      <div class="bl-hud">
+        <div class="bl-stat">Βαθμοί <span id="bl-score">0</span></div>
+        <div class="bl-stat">Επίπεδο <span id="bl-level">1</span></div>
+        <div class="bl-stat">Ζωές <span id="bl-lives">3</span></div>
+        <div class="bl-stat">Ρεκόρ <span id="bl-best">0</span></div>
+      </div>
+
+      <div class="bl-gravity">
+        <label for="bl-gravity">Βαρύτητα:</label>
+        <select id="bl-gravity">
+          <option value="earth">Γη (g = 9,8 m/s²)</option>
+          <option value="mars">Άρης (g = 3,7 m/s²)</option>
+          <option value="moon">Σελήνη (g = 1,6 m/s²)</option>
+        </select>
+      </div>
+
+      <canvas id="bl-canvas" aria-label="Παιχνίδι με μπαλόνια" role="img"></canvas>
+
+      <div class="bl-controls" aria-label="Χειριστήρια αφής">
+        <button type="button" id="bl-left" aria-label="Αριστερά"><i class="fas fa-chevron-left"></i></button>
+        <button type="button" id="bl-shoot" aria-label="Βολή"><i class="fas fa-arrow-up"></i> Βολή</button>
+        <button type="button" id="bl-right" aria-label="Δεξιά"><i class="fas fa-chevron-right"></i></button>
+      </div>
+
+      <p class="bl-help">
+        <strong>← →</strong> (ή <strong>A D</strong>) κίνηση &nbsp;·&nbsp;
+        <strong>Space</strong> (ή <strong>↑</strong>) βολή. Κάθε μπαλόνι που χτυπάς σπάει σε δύο μικρότερα, μέχρι να εξαφανιστούν όλα.
+        Σπάσε τα όλα και απόφυγε να σε πετύχουν.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Τετράδια Φυσικής</p>
+  </footer>
+
+  <script src="balloons.js"></script>
+</body>
+</html>

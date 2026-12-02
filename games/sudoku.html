@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sudoku | Τετράδια Φυσικής</title>
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Roboto+Slab:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="sudoku.css">
+</head>
+
+<body>
+  <header>
+    <a href="../index.html" class="logo-link">
+      <div class="header-container">
+        <img src="../images/earth.jpg" alt="Logo" class="oval-image">
+        <div>
+          <div class="title-text">Τετράδια Φυσικής</div>
+          <div class="subheader">«...γιατί Τέχνη δεν είναι μόνο η Φυσική»</div>
+        </div>
+      </div>
+    </a>
+
+    <div class="gif-container">
+      <img src="../images/bird.gif" alt="">
+    </div>
+
+    <nav>
+      <a href="../index.html">Αρχική</a>
+      <a href="games.html" class="active" aria-label="Παιχνίδια" title="Παιχνίδια"><i class="fas fa-gamepad"></i></a>
+      <a href="../other/contact.html" class="contact-link" aria-label="Επικοινωνία"><i class="fas fa-envelope"></i></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="sd-box" aria-label="Sudoku">
+      <h1 class="sd-title">Sudoku</h1>
+
+      <div class="sd-levels" id="sd-levels" role="group" aria-label="Επίπεδο δυσκολίας">
+        <button type="button" class="sd-btn" data-level="easy">Εύκολο</button>
+        <button type="button" class="sd-btn" data-level="medium">Μέτριο</button>
+        <button type="button" class="sd-btn" data-level="hard">Δύσκολο</button>
+      </div>
+
+      <div class="sd-info">
+        <div class="sd-stat">Χρόνος <span id="sd-time">00:00</span></div>
+        <div class="sd-stat">Λάθη <span id="sd-errors">0</span></div>
+        <div class="sd-stat">Υποδείξεις <span id="sd-hints">0</span></div>
+      </div>
+
+      <div class="sd-board-wrap">
+        <div class="sd-board" id="sd-board" role="grid" aria-label="Ταμπλό Sudoku"></div>
+        <div class="sd-loading" id="sd-loading" hidden>Δημιουργία...</div>
+      </div>
+
+      <p class="sd-message" id="sd-message" aria-live="polite"></p>
+
+      <div class="sd-pad" id="sd-pad" role="group" aria-label="Αριθμοί"></div>
+
+      <div class="sd-actions">
+        <button type="button" id="sd-notes" class="sd-btn" aria-pressed="false"><i class="fas fa-pencil"></i> Σημειώσεις: <b>Off</b></button>
+        <button type="button" id="sd-erase" class="sd-btn"><i class="fas fa-eraser"></i> Σβήσιμο</button>
+        <button type="button" id="sd-hint" class="sd-btn"><i class="fas fa-lightbulb"></i> Υπόδειξη</button>
+        <button type="button" id="sd-new" class="sd-btn"><i class="fas fa-rotate-right"></i> Νέο παιχνίδι</button>
+      </div>
+
+      <p class="sd-help">
+        Διάλεξε ένα κελί και πάτα έναν αριθμό (και από το πληκτρολόγιο 1–9). Βελάκια για μετακίνηση,
+        Backspace για σβήσιμο, N για σημειώσεις. Κάθε αριθμός πρέπει να υπάρχει μία φορά σε κάθε γραμμή, στήλη και πλαίσιο 3×3.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Τετράδια Φυσικής</p>
+  </footer>
+
+  <script src="sudoku.js"></script>
+</body>
+</html>
