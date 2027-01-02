@@ -120,22 +120,3 @@ nav a.active {
 .bl-help strong {
   color: #d8d8dc;
 }
-
-@media (max-width: 600px) {
-  .bl-box {
-    padding: 18px 12px 22px;
-  }
-  .bl-title {
-    font-size: 25px;
-  }
-  .bl-stat {
-    min-width: 90px;
-    padding: 5px 10px;
-    font-size: 14px;
-  }
-  .bl-controls button {
-    flex: 1;
-    min-width: 0;
-    padding: 16px 10px;
-  }
-}

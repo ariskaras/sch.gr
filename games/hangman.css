@@ -286,27 +286,3 @@ nav a.active {
   line-height: 1.6;
   color: #b5b5ba;
 }
-
-@media (max-width: 600px) {
-  .hm-box {
-    padding: 18px 12px 22px;
-  }
-  .hm-title {
-    font-size: 25px;
-  }
-  .hm-intro {
-    font-size: 16px;
-  }
-  .hm-key {
-    width: 40px;
-    height: 44px;
-    font-size: 20px;
-  }
-  .hm-keyboard {
-    gap: 6px;
-  }
-  .hm-slot {
-    min-width: 26px;
-    font-size: 24px;
-  }
-}

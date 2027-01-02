@@ -208,20 +208,3 @@ nav a.active {
 .ms-help strong {
   color: #d8d8dc;
 }
-
-@media (max-width: 600px) {
-  .ms-box {
-    padding: 18px 12px 22px;
-  }
-  .ms-title {
-    font-size: 25px;
-  }
-  .ms-bar {
-    flex-wrap: wrap;
-    justify-content: center;
-  }
-  .ms-stat {
-    min-width: 80px;
-    font-size: 19px;
-  }
-}
